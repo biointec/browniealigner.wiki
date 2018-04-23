@@ -5,11 +5,11 @@ brownieAligner is part of brownie software (see wiki page: https://github.com/jf
 
 brownieAligner aligns short Illumina reads to the de Bruijn graphs. To do this you need first builds the graph based on an input data (could be a reference genome for example) 
 
-brownie index [options] file1 [file2]...;
+    brownie index [options] file1 [file2]...;
 
 Then align your reads to the graph. 
 
-brownie align [options] [file_options] file1 [[file_options] file2]...
+    brownie align [options] [file_options] file1 [[file_options] file2]...
 
 options:
 
@@ -26,6 +26,7 @@ file_options:
     -o    output    aligned output read file name [default = inputfile.corr]
 
 Example :
+    
      brownie index -k 31 -t 4 -p tempDir genome.fasta
      brownie align -k 31 -t 4 -p tempDir -o outputB.fastq inputB.fastq
 
