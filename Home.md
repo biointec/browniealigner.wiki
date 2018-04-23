@@ -39,7 +39,7 @@ The output file contains the corrected reads which are the corresponding sub-seq
 1. The first part shows the read ID (here in this example we show the pair forward and reverse read).
 2. The second part A(*)A shows if the read aligned (A(1)A) to the graph or not (A(0)A).
 3. The third part S(*)S, is the similarity score after alignment. 
-4. The fourth part B(*1. )B shows if the read is aligned with the branch and bound algorithm or not. 
+4. The fourth part B(*)B shows if the read is aligned with the branch and bound algorithm (B(1)B) or not (B(0)B). 
 5. The fifth part P(*)P shows the offset position of the node that the read aligns to (for both the forward and the reverse complement). 
 6. The last part C(*)C, is the chain of nodes that the read aligns to. Nodes with the negative sign are reverse complement of those stored in nodes.stage2. 
 
