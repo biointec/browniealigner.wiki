@@ -32,11 +32,21 @@ Examples :
 
 The output file contains the corrected reads which are the corresponding sub-sequences from the reference sequence extracted from the graph after the alignment. Additionally, in the tempDir directory, you can find nodes of the graph in nodes.stage2 file. There is also a ncf file with the same name as the output file which contains the alignment path for each read. In this file for every read, there is a tab separated line like this:   
 
-    >SRR1206093.37/1  A(1)A   S(251)S B(0)B   P(42,33957)     C(-200 -927 -137)C
-    >SRR1206093.37/2  A(1)A   S(250)S B(0)B   P(33818,117)    C(137)C
+    >SRR1206093.37/1  A(1)A   S(251)S B(0)B   P(42,33957)P     C(-200 -927 -137)C
+    >SRR1206093.37/2  A(1)A   S(250)S B(0)B   P(33818,117)P    C(137)C
 
 
-The first part is the read ID, the second part shows if the read aligned (A(1)A) to the graph or not (A(0)A). The third part is the similarity score after alignment. The forth part shows if the read is aligned with the branch and bound algorithm or not. The fifth part shows the offset position of the node that the read aligns to (for both the forward and the reverse complement). The last part is the chain of nodes that the read aligns to it. Nodes with the negative sign are reverse complement of those stored in nodes.stage2. 
+The first part is the read ID,
+
+The second part A(*)A shows if the read aligned (A(1)A) to the graph or not (A(0)A).
+
+The third part S(*)S, is the similarity score after alignment. 
+
+The fourth part B(*)B shows if the read is aligned with the branch and bound algorithm or not. 
+
+The fifth part P(*)P shows the offset position of the node that the read aligns to (for both the forward and the reverse complement). 
+
+The last part C(*)C, is the chain of nodes that the read aligns to. Nodes with the negative sign are reverse complement of those stored in nodes.stage2. 
 
 Report bugs to Jan Fostier <jan.fostier@ugent.be>
 
