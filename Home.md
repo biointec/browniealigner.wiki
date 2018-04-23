@@ -25,4 +25,10 @@ file_options:
 
     -o    output    aligned output read file name [default = inputfile.corr]
 
+Example :
+     brownie index -k 31 -t 4 -p tempDir genome.fasta
+     brownie align -k 31 -t 4 -p tempDir -o outputB.fastq inputB.fastq
+
+Report bugs to Jan Fostier <jan.fostier@ugent.be>
+
 
