@@ -36,7 +36,7 @@ The output file contains the corrected reads which are the corresponding sub-seq
     >SRR1206093.37/2  A(1)A   S(250)S B(0)B   P(33818,117)P    C(137)C
 
 
-1. The first part shows the read ID (here in this example we show the pair forward and reverse read),
+1. The first part shows the read ID (here in this example we show the pair forward and reverse read).
 2. The second part A(*)A shows if the read aligned (A(1)A) to the graph or not (A(0)A).
 3. The third part S(*)S, is the similarity score after alignment. 
 4. The fourth part B(*1. )B shows if the read is aligned with the branch and bound algorithm or not. 
