@@ -25,10 +25,17 @@ file_options:
 
     -o    output    aligned output read file name [default = inputfile.corr]
 
-Example :
+Examples :
     
      brownie index -k 31 -t 4 -p tempDir genome.fasta
      brownie align -k 31 -t 4 -p tempDir -o outputB.fastq inputB.fastq
+
+In the tempDir directory, you can find nodes of the graph in nodes.stage2 file. There is also a ncf file with the same name as the output file which contains the alignment path for each read. In this file for every read, there is a tab separated line like this:   
+
+>SRR1206093.23  A(1)A   S(249)S B(0)B   P(75,75)        C(538 641 -454 -966 -645 -405)C
+
+The first part is the read ID, the second part shows if the read aligned (A(1)A) to the graph or not (A(0)A). The third part is the similarity score after alignment. The forth part shows if the read is aligned with the branch and bound algorithm or not. The fifth part shows the offset position of the node that read aligns to.      
+
 
 Report bugs to Jan Fostier <jan.fostier@ugent.be>
 
