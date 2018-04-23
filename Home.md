@@ -13,10 +13,15 @@ brownie align [options] [file_options] file1 [[file_options] file2]...
 
 options:
 
-        cout << "  -h\t--help\t\tdisplay help page\n";
-        cout << " [options arg]\n";
-        cout << "  -k\t--kmersize\tkmer size [default = 31]\n";
-        cout << "  -t\t--threads\tnumber of threads [default = available cores]\n";
-        cout << "  -e\t--essa\t\tsparseness factor of index structure [default = 1]\n";
-        cout << "  -nBB\t--noBranchAndBound\t do not use branch&Bound pruning\n" ;  
-        cout << "  -nMM\t--noMarkovModel\t do not use Markov Model\n" ; 
+    -h    --help    display help page
+    options arg
+    -k      --kmersize            kmer size [default = 31]
+    -t      --threads             number of threads [default = available cores]
+    -e      --essa                sparseness factor of index structure [default = 1]
+    -nBB    --noBranchAndBound    do not use branch&Bound pruning
+    -nMM    --noMarkovModel       do not use Markov Model
+
+file_options:
+    -o    output    aligned output read file name [default = inputfile.corr]
+
+
