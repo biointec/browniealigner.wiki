@@ -22,6 +22,7 @@ options:
     -nMM    --noMarkovModel       do not use Markov Model
 
 file_options:
+
     -o    output    aligned output read file name [default = inputfile.corr]
 
 
