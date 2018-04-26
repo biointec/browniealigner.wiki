@@ -21,6 +21,8 @@ options:
     -nBB    --noBranchAndBound    do not use branch&Bound pruning
     -nMM    --noMarkovModel       do not use Markov Model
 
+Using -nBB or -nMM commands is not recommended.
+
 file_options:
 
     -o    output    aligned output read file name [default = inputfile.corr]
