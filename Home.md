@@ -30,9 +30,9 @@ file_options:
 Examples :
     
      brownie index -k 31 -t 4 -p tempDir genome.fasta
-     brownie align -k 31 -t 4 -p tempDir -o outputB.fastq inputB.fastq
+     brownie align -k 31 -t 4 -p tempDir -o output.fastq input.fastq
 
-The output file contains the corrected reads which are the corresponding sub-sequences from the reference sequence extracted from the graph after the alignment. Additionally, in the tempDir directory, you can find nodes of the graph in nodes.stage2 file. There is also a ncf file with the same name as the output file which contains the alignment path for each read. In this file for every read, there is a tab separated line like this:   
+The output file contains aligned reads which are the corresponding sub-sequences from the reference sequence extracted from the graph after the alignment. Additionally, in the tempDir directory, you can find nodes of the graph in nodes.stage2 file. There is also a ncf file with the same name as the output file which contains the alignment path for each read. In this file for every read, there is a tab separated line like this:   
 
     >SRR1206093.37/1  A(1)A   S(251)S B(0)B   P(42,33957)P     C(-200 -927 -137)C
     >SRR1206093.37/2  A(1)A   S(250)S B(0)B   P(33818,117)P    C(137)C
@@ -45,6 +45,6 @@ The output file contains the corrected reads which are the corresponding sub-seq
 5. The fifth part P(*)P shows the offset position of the node that the read aligns to (for both the forward and the reverse complement). 
 6. The last part C(*)C, is the chain of nodes that the read aligns to. Nodes with the negative sign are reverse complement of those stored in nodes.stage2. 
 
-Report bugs to Jan Fostier <jan.fostier@ugent.be>
+
 
 
