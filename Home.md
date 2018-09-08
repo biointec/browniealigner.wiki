@@ -3,11 +3,12 @@ Welcome to the brownieAligner wiki page!
 
 brownieAligner is part of brownie software (see wiki page: https://github.com/jfostier/brownie/wiki).
 
-brownieAligner aligns short Illumina reads to the de Bruijn graphs. To do this you need first builds the graph based on an input data (could be a reference genome for example) 
+brownieAligner aligns short Illumina reads to the de Bruijn graphs. To do this you need first builds the graph based on an input data (could be a reference genome or other Illumina dataset  for example) 
+
 
     brownie index [options] file1 [file2]...;
 
-Then align your reads to the graph. 
+Then align your reads to the graph with this command: 
 
     brownie align [options] [file_options] file1 [[file_options] file2]...
 
@@ -21,7 +22,7 @@ options:
     -nBB    --noBranchAndBound    do not use branch&Bound pruning
     -nMM    --noMarkovModel       do not use Markov Model
 
-Using -nBB or -nMM commands is not recommended.
+Using -nBB or -nMM commands is not recommended.However, if you want a faster performance you can use -nMM.
 
 file_options:
 
@@ -32,7 +33,7 @@ Examples :
      brownie index -k 31 -t 4 -p tempDir genome.fasta
      brownie align -k 31 -t 4 -p tempDir -o output.fastq input.fastq
 
-The output file contains aligned reads which are the corresponding sub-sequences from the reference sequence extracted from the graph after the alignment. Additionally, in the tempDir directory, you can find nodes of the graph in nodes.stage2 file. There is also a ncf file with the same name as the output file which contains the alignment path for each read. In this file for every read, there is a tab separated line like this:   
+The output file contains aligned reads which are the corresponding subsequences from the reference sequence extracted from the graph after the alignment.  In the tempDir directory, you can find nodes of the graph in nodes.stage*  file. There is also an ncf file with the same name as the output file which contains the alignment path for each read. In this file for every read, there is a tab separated line like this:   
 
     >SRR1206093.37/1  A(1)A   S(251)S B(0)B   P(42,33957)P     C(-200 -927 -137)C
     >SRR1206093.37/2  A(1)A   S(250)S B(0)B   P(33818,117)P    C(137)C
